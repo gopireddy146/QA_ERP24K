@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="QA.QA.ScriptingCode">
+      <class name="QA.QA.RunTestCases">
         <methods>
           <include name="afterClass"/>
           <include name="beforeMethod"/>
           <include name="toRunTestCases"/>
         </methods>
-      </class> <!-- QA.QA.ScriptingCode -->
+      </class> <!-- QA.QA.RunTestCases -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

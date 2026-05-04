@@ -35,7 +35,7 @@ public class ReusedMethods extends RunTestCases {
   public void screenshot(String sc) throws IOException 
   {
 	  File source =  ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-	  File Target = new File("C:\\Users\\gopir\\git\\ERP24K\\src\\data\\java\\TEST PROOFS"+sc+".jpg");
+	  File Target = new File("C:\\Users\\user\\git\\ERP24K\\src\\data\\java\\TEST PROOFS\\"+sc+".jpg");
 	  FileHandler.copy(source, Target);
 	  /*
 	  File source = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
@@ -44,8 +44,7 @@ public class ReusedMethods extends RunTestCases {
 	  	  */
   }
   
-  //Mettu tho kodatha
-  //Baekaroda
+
   
   
   public void printUsingRobot(String p) throws AWTException, IOException {
@@ -60,7 +59,7 @@ public class ReusedMethods extends RunTestCases {
 	    BufferedImage screenCapture = robot.createScreenCapture(screenRect);
 
 	    // Save screenshot to file
-	    File file = new File("C:\\Users\\user\\eclipse-workspace\\QA\\src\\data\\java\\TEST PROOFS\\"+p+".png");
+	    File file = new File("C:\\Users\\user\\git\\ERP24K\\src\\data\\java\\TEST PROOFS\\"+p+".png");
 	    ImageIO.write(screenCapture, "png", file);
   }
   

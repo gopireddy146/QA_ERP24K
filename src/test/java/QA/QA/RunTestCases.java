@@ -11,13 +11,16 @@ public class RunTestCases extends OpeningBrowser {
 	  
 	  ScriptingCode code = new ScriptingCode();
 	    code.login();
-	    code.dashboard();
+	   // code.dashboard();
+	    code.inventory();
+		   // code.singlegenerateBarcode_Wt();
+		   //  code.multiplegenerateBarcode_Wt();
 //	   code.Estimation();
 //	   code.more();
 //	    code.master();
 //	    code.addPurity();
 //	   code.price();
-	   code.Schemes();
+	 //  code.Schemes();
 	   
 	  
 	    
